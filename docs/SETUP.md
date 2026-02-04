@@ -87,8 +87,8 @@ The project is configured to use SQLite by default for local development.
 
 1. **Apply migrations**
    ```bash
-   python manage.py makemigrations
-   python manage.py migrate
+   python3 manage.py makemigrations
+   python3 manage.py migrate
    ```
 
 2. **Start the server**
